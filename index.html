@@ -1,0 +1,916 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ян Медведь, маркетолог</title>
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="description" content="Ян Медведь, маркетолог и SMM-менеджер: стратегия, performance-реклама, Reels и UGC, ИИ-автоматизация контента на n8n.">
+<meta name="color-scheme" content="light">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ян Медведь">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Ян Медведь, маркетолог">
+<meta property="og:description" content="Ян Медведь, маркетолог и SMM-менеджер: стратегия, performance-реклама, Reels и UGC, ИИ-автоматизация контента на n8n.">
+<meta property="og:url" content="https://ybroken.github.io/">
+<meta property="og:image" content="https://ybroken.github.io/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ян Медведь, маркетолог: 36,7 млн просмотров в Instagram, рост ВКонтакте с 20,5K до 66K подписчиков">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ян Медведь, маркетолог">
+<meta name="twitter:description" content="Ян Медведь, маркетолог и SMM-менеджер: стратегия, performance-реклама, Reels и UGC, ИИ-автоматизация контента на n8n.">
+<meta name="twitter:image" content="https://ybroken.github.io/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,500;0,600;1,500;1,600&family=Onest:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f3f1ec;
+    --paper: #fbfaf7;
+    --ink: #1a1a18;
+    --ink-2: #57564f;
+    --ink-3: #8a887f;
+    --line: #dcd8ce;
+    --green: #2f5a4c;
+    --mark: #f6e27a;
+    --dark: #161615;
+    --serif: "Cormorant", "Times New Roman", serif;
+    --sans: "Onest", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+    --pad: clamp(20px, 4vw, 64px);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; }
+  em { font-style: italic; color: var(--green); }
+  .wrap { max-width: 1280px; margin: 0 auto; padding: 0 var(--pad); }
+  .mono { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); }
+  .todo { color: var(--ink-3); border-bottom: 1px dashed currentColor; font-style: normal; }
+  .dot { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--green); margin-right: 10px; vertical-align: 1px; }
+  .dot.live { animation: pulse 2s infinite; }
+  @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(47,90,76,.5); } 70% { box-shadow: 0 0 0 8px rgba(47,90,76,0); } 100% { box-shadow: 0 0 0 0 rgba(47,90,76,0); } }
+
+  .h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(40px, 5.2vw, 72px); line-height: .98; letter-spacing: -.015em; margin: 0; }
+
+  .btn {
+    display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 22px; border-radius: 999px;
+    font: 500 15px/1 var(--sans); border: 1px solid var(--line); background: transparent; color: var(--ink);
+    transition: background .2s, color .2s, border-color .2s, transform .2s;
+  }
+  .btn:hover { border-color: var(--ink); }
+  .btn.dark { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .btn.dark:hover { background: var(--green); border-color: var(--green); }
+  .link { display: inline-flex; align-items: center; gap: 8px; font-weight: 500; font-size: 15px; }
+  .link span { transition: transform .2s; }
+  .link:hover span { transform: translateX(4px); }
+
+  .hdr { position: fixed; top: 0; left: 0; right: 0; z-index: 20; transition: background .3s, border-color .3s; border-bottom: 1px solid transparent; }
+  .hdr.scrolled { background: rgba(243,241,236,.86); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-color: var(--line); }
+  @supports (-moz-appearance: none) { .hdr.scrolled { background: rgba(243,241,236,.97); backdrop-filter: none; } }
+  .proj.off *, .proj.off *::before, .proj.off *::after, .marquee.off .track { animation-play-state: paused !important; }
+  .proj.cov > .txt > *, .proj.cov > .vis > * { visibility: hidden; }
+  .hdr .in { display: flex; align-items: center; justify-content: space-between; height: 72px; padding: 0 var(--pad); max-width: 1280px; margin: 0 auto; }
+  .logo { font-family: var(--serif); font-size: 24px; font-weight: 600; letter-spacing: -.01em; }
+  .hdr nav { display: flex; gap: 28px; font-size: 15px; }
+  .hdr nav a { color: var(--ink-2); transition: color .2s; }
+  .hdr nav a:hover { color: var(--ink); }
+  .hdr .right { display: flex; align-items: center; gap: 18px; font-size: 14px; }
+  .hdr .btn { height: 40px; padding: 0 18px; font-size: 14px; }
+  .hdr:not(.scrolled) .logo { display: none; }
+  .hdr:not(.scrolled) .in { margin-left: 44.444%; max-width: none; }
+  @media (max-width: 1320px) { .hdr .right .em { display: none; } }
+
+  .hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); min-height: 100vh; }
+  .hero-photo { position: relative; background: #2b1a12; overflow: hidden; }
+  .hero-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%; transform: scale(1.04); animation: settle 1.6s cubic-bezier(.2,.7,.2,1) forwards; }
+  @keyframes settle { to { transform: scale(1); } }
+  .hero-photo .cap { position: absolute; left: 32px; bottom: max(28px, calc(100% - 100vh + 28px)); color: #f3f1ec; }
+  .hero-photo .cap b { display: block; font-family: var(--serif); font-weight: 500; font-size: 30px; }
+  .hero-text { padding: 120px var(--pad) 56px; display: flex; flex-direction: column; justify-content: center; }
+  .hero h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(64px, 8.2vw, 128px); line-height: .9; letter-spacing: -.02em; margin: 22px 0 28px; }
+  .hero h1 em { display: block; }
+  .hero .lead { font-size: 19px; line-height: 1.55; color: var(--ink-2); max-width: 520px; margin: 0 0 30px; }
+  .hero .ctas { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 56px; }
+  .xp-head { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+  .xp-row { display: grid; grid-template-columns: 130px minmax(0, 1fr) auto; gap: 16px; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 15px; }
+  .xp-row .yrs { font-family: var(--mono); font-size: 12px; color: var(--ink-3); }
+  .xp-row b { font-weight: 600; }
+  .xp-row .where { color: var(--ink-3); font-size: 14px; }
+  @media (min-width: 1600px) {
+    .hero { grid-template-columns: minmax(0, 1fr) 880px; }
+    .hdr:not(.scrolled) .in { margin-left: calc(100% - 880px); max-width: 880px; }
+    .wrap, .hdr .in { max-width: 1600px; }
+  }
+
+  .marquee { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); overflow: hidden; padding: 22px 0; background: var(--bg); }
+  .marquee .track { display: flex; width: max-content; animation: run 84s linear infinite; }
+  .marquee:hover .track { animation-play-state: paused; }
+  .marquee .item { display: flex; align-items: baseline; gap: 14px; padding: 0 40px; border-right: 1px solid var(--line); white-space: nowrap; }
+  .marquee .item .mono { font-size: 11px; }
+  .marquee .item b { font-family: var(--serif); font-weight: 500; font-size: 32px; letter-spacing: -.01em; }
+  @keyframes run { to { transform: translateX(-50%); } }
+
+  section { padding: clamp(96px, 12vw, 160px) 0 0; }
+  .shead { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 40px; align-items: end; margin-bottom: 56px; }
+  .shead p { color: var(--ink-2); margin: 0 0 8px; max-width: 420px; }
+  .shead .aside { display: flex; flex-direction: column; gap: 16px; align-items: flex-start; }
+
+  .stack { display: grid; gap: 40px; padding-bottom: 40px; }
+  .proj {
+    position: sticky; top: calc(100px + var(--i) * 14px);
+    display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); min-height: 520px;
+    background: var(--paper); border-radius: 24px; overflow: hidden;
+    box-shadow: 0 1px 0 rgba(0,0,0,.04), 0 24px 60px -24px rgba(30,28,20,.22);
+    transform: rotate(var(--rot, 0deg));
+  }
+  .proj .txt { padding: clamp(24px, 3.4vw, 44px); display: flex; flex-direction: column; justify-content: space-between; gap: 32px; }
+  .proj h3 { font-family: var(--serif); font-weight: 500; font-size: clamp(38px, 4vw, 56px); line-height: .98; letter-spacing: -.015em; margin: 14px 0 14px; }
+  .proj p { margin: 0; color: var(--ink-2); max-width: 380px; }
+  .proj p a { text-decoration: underline; text-decoration-color: var(--ink-3); text-decoration-thickness: 1px; text-underline-offset: 3px; transition: color .2s, text-decoration-color .2s; }
+  .proj p a:hover { color: var(--ink); text-decoration-color: currentColor; }
+  .proj .res .mono { display: block; margin-bottom: 6px; }
+  .proj .res b { font-family: var(--serif); font-weight: 500; font-size: clamp(36px, 3.8vw, 54px); line-height: 1; letter-spacing: -.015em; }
+  .proj .foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+  .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+  .tags span { font-size: 13px; padding: 5px 12px; border-radius: 999px; background: var(--bg); color: var(--ink-2); }
+  .proj .vis { position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  .proj .vis i { font-family: var(--serif); font-weight: 500; font-size: clamp(80px, 11vw, 168px); letter-spacing: -.03em; opacity: .9; }
+  .proj .vis .slot { position: absolute; left: 20px; bottom: 18px; font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 10px; border-radius: 999px; background: rgba(255,255,255,.7); color: var(--ink-2); }
+  .v-olive { background: #2f5a4c; color: #e9efe9; }
+  .v-sand { background: #e6dccb; color: #3b3427; }
+  .v-ink { background: #1f1f1d; color: #f3f1ec; }
+  .v-mark { background: #f2dc6c; color: #2b2610; }
+  .v-stone { background: #cfd2cb; color: #252722; }
+  .v-clay { background: #c9a98d; color: #2c2017; }
+  .proj .res .sub { margin: 8px 0 0; font-size: 15px; color: var(--ink-2); max-width: 420px; }
+  .v-black { background: #0b0b0b; color: #f3f1ec; }
+  .vis .pill { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 10px; border-radius: 999px; background: #fff; color: var(--ink); white-space: nowrap; }
+  .vis .pill.dk { background: #1a1a18; color: #f3f1ec; }
+  .vis .overlap { position: relative; width: 100%; height: 100%; min-height: 520px; }
+  .vis .overlap figure { position: absolute; margin: 0; border-radius: 14px; background: #fff; box-shadow: 0 24px 50px -18px rgba(0,0,0,.6); }
+  .vis .overlap img { display: block; width: 100%; height: auto; border-radius: 14px; }
+  .vis .overlap .pill { position: absolute; left: 16px; top: -13px; }
+  .vis .overlap .back { width: 62%; left: 7%; top: 9%; transform: rotate(-2deg); }
+  .vis .overlap .front { width: 66%; right: 6%; bottom: 9%; transform: rotate(1.5deg); }
+  .vis .slider { width: 100%; padding: 32px; display: flex; flex-direction: column; gap: 14px; }
+  .vis .slider .frame { position: relative; aspect-ratio: 1200 / 491; border-radius: 14px; overflow: hidden; background: #0f1218; box-shadow: 0 24px 50px -18px rgba(0,0,0,.45); user-select: none; touch-action: pan-y; cursor: ew-resize; }
+  .vis .slider img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: left top; pointer-events: none; }
+  .vis .slider img.before { clip-path: inset(0 calc(100% - var(--x, 50%)) 0 0); }
+  .vis .slider .bar { position: absolute; top: 0; bottom: 0; left: var(--x, 50%); width: 2px; margin-left: -1px; background: #fff; }
+  .vis .slider .bar::after { content: "↔"; position: absolute; top: 50%; left: 50%; width: 40px; height: 40px; margin: -20px 0 0 -20px; border-radius: 50%; background: #fff; color: var(--ink); display: grid; place-items: center; font-size: 18px; box-shadow: 0 6px 16px rgba(0,0,0,.35); }
+  .vis .slider .legend { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .vis .slider .hint { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; opacity: .7; }
+  .vis .bento { width: 100%; padding: 28px; display: grid; grid-template-columns: 1.5fr 1fr; gap: 12px; align-content: center; }
+  .vis .bento figure { margin: 0; display: flex; flex-direction: column; gap: 8px; }
+  .vis .bento img { display: block; width: 100%; height: auto; border-radius: 12px; background: #000; }
+  .vis .bento .rt { grid-row: span 2; align-self: center; }
+  .vis .bento .ac { grid-column: span 2; }
+  .vis .bento .ac img { height: 170px; object-fit: cover; object-position: center 35%; border-radius: 0; }
+  .vis .bento figcaption { font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; opacity: .6; }
+  .vis .bento .win { display: block; border-radius: 12px; overflow: hidden; background: #fff; box-shadow: 0 24px 50px -18px rgba(0,0,0,.7); }
+  .vis .bento .win::before { content: ""; display: block; height: 20px; background: #e9e7e2; background-image: radial-gradient(circle at 13px 10px, #ff5f57 4px, transparent 5px), radial-gradient(circle at 28px 10px, #febc2e 4px, transparent 5px), radial-gradient(circle at 43px 10px, #28c840 4px, transparent 5px); }
+  .vis .story { position: relative; width: 100%; padding: 40px 32px; display: flex; flex-direction: column; justify-content: center; }
+  .vis .story figure { position: relative; margin: 0; border-radius: 12px; box-shadow: 0 24px 50px -18px rgba(0,0,0,.6); }
+  .vis .story img { display: block; width: 100%; height: auto; border-radius: 12px; }
+  .vis .story .pill { position: absolute; top: -13px; left: 16px; z-index: 2; }
+  .vis .story .site { width: 90%; align-self: flex-start; transform: rotate(-1.5deg); background: #000; }
+  .vis .story .logo { position: absolute; width: 21%; right: 22px; top: 18px; transform: rotate(5deg); background: #0b0e13; z-index: 3; }
+  .vis .story .maps { position: relative; display: flex; align-items: flex-end; margin-top: -26px; }
+  .vis .story .maps .pill { left: 38%; }
+  .vis .story .was { width: 60%; transform: rotate(-2.5deg); background: #222; box-shadow: 0 0 0 1px rgba(255,255,255,.22), 0 24px 50px -18px rgba(0,0,0,.6); }
+  .vis .story .now { width: 50%; margin: 0 0 -14px -12%; transform: rotate(1.5deg); z-index: 2; background: #1c1c1e; box-shadow: 0 0 0 1px rgba(255,255,255,.22), 0 24px 50px -18px rgba(0,0,0,.7); }
+  .vis .brand { width: 100%; padding: 40px; display: flex; flex-direction: column; gap: 36px; }
+  .vis .brand .logo { width: min(80%, 420px); height: auto; }
+  .vis .brand .row { display: flex; gap: 14px; }
+  .vis .brand .sw { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+  .vis .brand .sw span { height: 64px; border-radius: 10px; background: var(--c); border: 1px solid #333; }
+  .vis .brand .sw b { font-family: var(--mono); font-weight: 400; font-size: 11px; letter-spacing: .08em; opacity: .75; }
+  .vis .brand .type { align-items: center; gap: 22px; }
+  .vis .brand .type img:first-child { width: 42%; height: auto; }
+  .vis .brand .type div { flex: 1; display: flex; flex-direction: column; font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; opacity: .75; }
+  .vis .brand .type b { font-weight: 400; }
+  .vis .brand .type .mg { width: 64px; height: auto; }
+  .vis .wall { width: 100%; height: 100%; min-height: 520px; max-height: 620px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; padding: 0 24px; overflow: hidden; position: relative; }
+  .vis .wall::before, .vis .wall::after { content: ""; position: absolute; left: 0; right: 0; height: 12%; z-index: 1; pointer-events: none; }
+  .vis .wall::before { top: 0; background: linear-gradient(#0b0b0b, rgba(11,11,11,0)); }
+  .vis .wall::after { bottom: 0; background: linear-gradient(rgba(11,11,11,0), #0b0b0b); }
+  .vis .wall .col { display: flex; flex-direction: column; gap: 12px; animation: wall-up 36s linear infinite; }
+  .vis .wall .col:nth-child(2) { animation-direction: reverse; animation-duration: 44s; }
+  .vis .wall .col:nth-child(3) { animation-duration: 40s; }
+  .vis .wall img { display: block; width: 100%; height: auto; border-radius: 10px; }
+  @keyframes wall-up { to { transform: translateY(calc(-50% - 6px)); } }
+  @media (prefers-reduced-motion: reduce) { .vis .wall .col { animation: none; } }
+  .vis .fanp { position: relative; width: 100%; height: 100%; min-height: 520px; }
+  .vis .fanp img { position: absolute; top: 50%; width: 40%; height: auto; border-radius: 8px; box-shadow: 0 20px 40px -14px rgba(0,0,0,.55); }
+  .vis .fanp img:nth-child(1) { left: 6%; transform: translateY(-50%) rotate(-6deg); z-index: 4; }
+  .vis .fanp img:nth-child(2) { left: 22%; transform: translateY(-54%) rotate(-2deg); z-index: 3; }
+  .vis .fanp img:nth-child(3) { left: 38%; transform: translateY(-50%) rotate(2deg); z-index: 2; }
+  .vis .fanp img:nth-child(4) { left: 54%; transform: translateY(-46%) rotate(6deg); z-index: 1; }
+  .pipe { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 15px; }
+  .pipe li { display: flex; gap: 12px; align-items: baseline; }
+  .pipe li .mono { min-width: 22px; }
+
+  .skills { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .skill { background: var(--paper); border: 1px solid var(--line); border-radius: 20px; padding: 28px; display: flex; flex-direction: column; transition: border-color .25s, transform .25s; }
+  a.skill:hover { border-color: var(--ink-3); transform: translateY(-3px); }
+  .skill .top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+  .skill h3 { font-family: var(--serif); font-weight: 500; font-size: 28px; line-height: 1.1; letter-spacing: -.01em; margin: 0; }
+  .skill .arr { font-size: 18px; line-height: 1; margin-top: 6px; color: var(--ink-3); transition: transform .25s, color .25s; }
+  a.skill:hover .arr { transform: translateX(4px); color: var(--ink); }
+  .skill .proof { margin: 28px 0 20px; }
+  .skill .proof b { display: block; font-family: var(--serif); font-weight: 500; font-size: 48px; line-height: 1; letter-spacing: -.02em; color: var(--green); }
+  .skill .proof span { display: block; margin-top: 10px; font-size: 14px; line-height: 1.4; color: var(--ink-2); }
+  .skill p { margin: 0 0 24px; color: var(--ink); font-size: 16px; line-height: 1.5; }
+  .skill .tools { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line); font-size: 13px; line-height: 1.5; color: var(--ink-3); }
+  .skill .tools span { white-space: nowrap; }
+  .skill .tools span:not(:last-child)::after { content: ","; }
+  .skill.accent { background: var(--green); border-color: var(--green); color: #eef2ee; }
+  .skill.accent .proof b, .skill.accent p { color: #eef2ee; }
+  .skill.accent .proof span, .skill.accent .tools, .skill.accent .arr { color: rgba(238,242,238,.72); }
+  .skill.accent .tools { border-color: rgba(238,242,238,.22); }
+  .skill.accent:hover { border-color: var(--green); }
+  .skill.accent:hover .arr { color: #eef2ee; }
+
+  .contact { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: center; background: #e9e6de; border-radius: 28px; padding: clamp(28px, 4vw, 56px); }
+  .contact .intro > p { color: var(--ink-2); max-width: 440px; margin: 18px 0 0; }
+  .clist { border-top: 1px solid #d3cfc4; }
+  .clist a { display: grid; grid-template-columns: minmax(0, 1fr) auto 20px; gap: 12px; align-items: baseline; padding: 16px 0; border-bottom: 1px solid #d3cfc4; transition: padding .25s; }
+  .clist a:hover { padding-left: 8px; }
+  .clist b { font-family: var(--serif); font-weight: 500; font-size: 28px; line-height: 1; }
+  .clist .v { font-family: var(--mono); font-size: 12px; color: var(--ink-3); }
+
+  footer { background: var(--dark); color: #e9e7e1; margin-top: clamp(96px, 12vw, 160px); padding: 72px 0 32px; }
+  footer .cols { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 32px; padding-bottom: 48px; border-bottom: 1px solid #333; }
+  footer .mono { color: #85837c; display: block; margin-bottom: 14px; }
+  footer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; font-size: 15px; }
+  footer ul a { color: #cfccc4; } footer ul a:hover { color: #fff; }
+  footer .bottom { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 24px; font-size: 13px; color: #85837c; }
+  footer .todo { color: #85837c; }
+
+  .js .rv { opacity: 0; transform: translateY(24px); transition: opacity .9s cubic-bezier(.2,.7,.2,1), transform .9s cubic-bezier(.2,.7,.2,1); }
+  .js .rv.in { opacity: 1; transform: none; }
+  @media (prefers-reduced-motion: reduce) {
+    .js .rv { opacity: 1; transform: none; transition: none; }
+    .marquee .track, .hero-photo img, .dot.live { animation: none; }
+    html { scroll-behavior: auto; }
+  }
+
+  @media (max-width: 1000px) {
+    .hdr:not(.scrolled) nav a { color: rgba(243,241,236,.85); }
+    .hero { grid-template-columns: 1fr; min-height: 0; }
+    .hero-photo { height: 72vh; min-height: 440px; }
+    .hero-text { padding-top: 48px; max-width: none; }
+    .hero-photo .cap b { display: none; }
+    .hdr:not(.scrolled) .in { margin-left: 0; }
+    .hdr:not(.scrolled) .logo { display: block; color: #f3f1ec; }
+    .hdr:not(.scrolled) .btn { color: #f3f1ec; border-color: rgba(243,241,236,.4); }
+    .shead { grid-template-columns: 1fr; gap: 20px; }
+    .proj { grid-template-columns: 1fr; position: relative; top: 0; transform: none; min-height: 0; }
+    .proj .vis { min-height: 220px; order: -1; }
+    .vis .overlap, .vis .fanp { min-height: 420px; }
+    .vis .wall { min-height: 440px; max-height: 460px; }
+    .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .contact { grid-template-columns: 1fr; }
+    footer .cols { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 600px) {
+    .vis .overlap, .vis .fanp { min-height: 320px; }
+    .vis .wall { min-height: 380px; max-height: 380px; padding: 0 14px; gap: 8px; }
+    .vis .brand { padding: 20px; gap: 24px; }
+    .vis .brand .type { gap: 12px; }
+    .vis .brand .type div { min-width: 0; font-size: 10px; }
+    .vis .brand .type .mg { width: 44px; }
+    .vis .story { padding: 28px 16px; }
+    .vis .bento { padding: 20px; }
+    .vis .bento .ac img { height: 130px; }
+    .vis .slider { padding: 20px; }
+    .hdr .right { display: none; }
+    .hdr .in { gap: 12px; }
+    .hdr nav { gap: 16px; font-size: 14px; }
+    .logo { font-size: 20px; white-space: nowrap; }
+    .xp-row { grid-template-columns: 1fr; gap: 2px; }
+    .skills { grid-template-columns: 1fr; }
+    .skill { padding: 24px 22px 20px; }
+      .clist a { grid-template-columns: minmax(0, 1fr) 20px; }
+    .clist .v { display: none; }
+    footer .cols { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 380px) {
+    .hdr .in { gap: 8px; padding: 0 16px; }
+    .hdr nav { gap: 10px; font-size: 13px; }
+    .logo { font-size: 17px; }
+    .hero h1 { font-size: 17vw; }
+    .proj h3 { font-size: 34px; }
+  }
+  .proj .v-mg { min-height: 560px; }
+  .v-mg { background: #0b0b0b; color: #f3f1ec; }
+  .plant { position: absolute; inset: 0; display: grid; grid-template-rows: 120px 1fr 190px; padding: 26px 0 30px; }
+  .plant .feed { position: relative; margin: 0 28px; }
+  .plant .feed span { position: absolute; top: 0; left: var(--l); font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: 7px 11px; border-radius: 999px; background: #1d1d1b; border: 1px solid #333; color: #e9e9e4; white-space: nowrap; animation: feed 4.8s var(--d) infinite ease-in; opacity: 0; }
+  .plant .feed span.g { background: #9AFF1C; color: #0b0b0b; border-color: #9AFF1C; }
+  @keyframes feed { 0% { transform: translateY(-6px) rotate(var(--r)); opacity: 0; } 15% { opacity: 1; } 70% { opacity: 1; } 100% { transform: translateY(104px) rotate(calc(var(--r) * -1)) scale(.7); opacity: 0; } }
+  .plant .shop { position: relative; z-index: 2; margin: 0 auto; width: min(78%, 460px); align-self: center; border-radius: 18px; background: #f3f1ec; color: #0b0b0b; padding: 18px 20px 20px; box-shadow: 0 30px 60px -20px rgba(0,0,0,.8); }
+  .plant .shop::before, .plant .shop::after { content: ""; position: absolute; top: -34px; width: 34px; height: 36px; border-radius: 6px 6px 0 0; background: #9AFF1C; }
+  .plant .shop::before { left: 22%; }
+  .plant .shop::after { right: 22%; height: 26px; top: -24px; }
+  .plant .shop .top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 14px; }
+  .plant .shop .top b { font-family: var(--serif); font-size: 34px; font-weight: 600; line-height: 1; }
+  .plant .shop .top .mono { color: #57564f; }
+  .plant .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+  .plant .steps div { border-radius: 10px; background: #e4e1d8; padding: 10px 10px 12px; font-size: 13px; line-height: 1.25; animation: lit 4.8s infinite; animation-delay: calc(var(--n) * 1.2s); }
+  .plant .steps .mono { display: block; margin-bottom: 6px; font-size: 10px; }
+  @keyframes lit { 0%, 24% { background: #9AFF1C; } 26%, 100% { background: #e4e1d8; } }
+  .plant .belt { position: relative; overflow: hidden; display: flex; align-items: flex-end; }
+  .plant .belt::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 16px; background: repeating-linear-gradient(90deg, #2a2a28 0 26px, #3b3b38 26px 28px); border-top: 2px solid #555; animation: roll 1.2s linear infinite; background-size: 28px 100%; }
+  @keyframes roll { to { background-position: 28px 0; } }
+  .plant .track { display: flex; flex: none; gap: 18px; padding: 0 18px 22px 0; width: max-content; animation: conv 36s linear infinite; }
+  .plant .track img { height: 160px; width: auto; border-radius: 8px; box-shadow: 0 14px 24px -12px rgba(0,0,0,.9); }
+  @keyframes conv { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+  .plant .belt::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 60px; background: linear-gradient(90deg, #0b0b0b, transparent); z-index: 1; }
+  @media (prefers-reduced-motion: reduce) {
+    .plant .feed span, .plant .steps div, .plant .belt::after, .plant .track { animation: none; }
+    .plant .feed span { opacity: 1; position: static; }
+    .plant .feed { display: flex; flex-wrap: wrap; gap: 6px; }
+  }
+  @media (max-width: 1000px) { .proj .v-mg { min-height: 520px; } }
+  @media (max-width: 600px) {
+    .plant { grid-template-rows: 110px 1fr 150px; }
+    .plant .shop { width: 88%; padding: 14px; }
+    .plant .steps { grid-template-columns: 1fr 1fr; }
+    .plant .track img { height: 120px; }
+  }
+  .trk { --lost: #c4532d; }
+  .proj .v-call { min-height: 520px; }
+  .trk .wave { display: flex; align-items: center; gap: 3px; height: 56px; overflow: hidden; }
+  .trk .wave b { flex: 1 1 0; min-width: 1px; border-radius: 2px; background: currentColor; height: calc(var(--h) * 1%); }
+  .trk .flag { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; padding: 6px 11px; border-radius: 999px; background: var(--lost); color: #fff; white-space: nowrap; }
+  .trk .flag::before { content: "!"; width: 16px; height: 16px; border-radius: 50%; background: #fff; color: var(--lost); display: grid; place-items: center; font-weight: 700; font-size: 11px; }
+  .trk { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; gap: 18px; padding: 34px; }
+  .trk .top { display: flex; justify-content: space-between; align-items: center; }
+  .trk .top .mono { color: #4f524b; }
+  .trk .box { position: relative; background: #fff; border-radius: 18px; padding: 56px 20px 18px; box-shadow: 0 24px 50px -24px rgba(0,0,0,.35); }
+  .trk .wave { height: 90px; gap: 2px; color: #b9bdb4; }
+  .trk .wave b.after { color: #e4e1d8; background: #e4e1d8; }
+  .trk .zone { position: absolute; top: 46px; bottom: 44px; left: 61%; width: 12%; background: rgba(196,83,45,.12); border-left: 2px solid var(--lost); }
+  .trk .pin { position: absolute; left: 61%; top: 12px; transform: translateX(-12px); }
+  .trk .lg { display: flex; justify-content: space-between; margin-top: 12px; font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: #8a887f; }
+  .trk .quote { background: #fff; border-radius: 16px; padding: 16px 18px; border-left: 4px solid var(--lost); box-shadow: 0 20px 40px -22px rgba(0,0,0,.45); display: grid; gap: 10px; font-size: 14px; }
+  .trk .quote p { margin: 0; color: #1a1a18; max-width: none; }
+  .trk .quote p small { display: block; font-family: var(--mono); font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: #8a887f; }
+  .trk .quote .r { color: #57564f; }
+  @media (max-width: 600px) {
+    .proj .v-call { min-height: 440px; }
+    .trk { padding: 18px; }
+    .trk .box { padding-top: 52px; }
+    .trk .pin { left: auto; right: 12px; transform: none; }
+  }
+  .vis .sheet { position: relative; margin: 0; width: 88%; border-radius: 12px; background: #fff; padding: 8px; box-shadow: 0 24px 50px -18px rgba(0,0,0,.5); transform: rotate(-1.5deg); }
+  .vis .sheet img { display: block; width: 100%; height: auto; border-radius: 6px; }
+  .vis .sheet .pill { position: absolute; left: 16px; top: -13px; }
+  @media (max-width: 600px) { .vis .sheet { width: 92%; padding: 5px; margin: 28px 0 20px; } }
+  .proj .v-lp { min-height: 560px; }
+  @media (max-width: 1000px) { .proj .v-lp { min-height: 520px; } }
+  .lp { position: absolute; inset: 0; display: flex; flex-direction: column; gap: 14px; padding: 30px 32px 32px; }
+  .lp .src { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+  .lp .src span { display: inline-flex; align-items: center; gap: 8px; background: #fff; border-radius: 12px; padding: 9px 13px; font-size: 14px; box-shadow: 0 12px 24px -16px rgba(0,0,0,.45); }
+  .lp .src span small { font-family: var(--mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: #8a887f; }
+  .lp .src i { font-style: normal; font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: #6b6150; }
+  .lp .win { position: relative; flex: 1; min-height: 0; display: flex; flex-direction: column; border-radius: 12px; overflow: hidden; background: #0e1116; box-shadow: 0 30px 60px -24px rgba(0,0,0,.55); }
+  .lp .bar { display: flex; gap: 6px; align-items: center; padding: 9px 12px; background: #ecebe6; flex: none; }
+  .lp .bar b { width: 9px; height: 9px; border-radius: 50%; background: #cfcac0; }
+  .lp .bar span { margin-left: 8px; flex: 1; min-width: 0; height: 20px; border-radius: 6px; background: #fff; font-family: var(--mono); font-size: 10.5px; color: #57564f; display: flex; align-items: center; padding: 0 9px; }
+  .lp .view { position: relative; flex: 1; min-height: 0; overflow: hidden; container-type: size; }
+  .lp .view img { position: absolute; top: 0; left: 0; width: 100%; height: auto; animation: lpscroll 14s ease-in-out infinite alternate; }
+  @keyframes lpscroll { 0%, 12% { transform: translateY(0); } 88%, 100% { transform: translateY(calc(-100% + 100cqh)); } }
+  .lp .goal { position: absolute; right: 14px; bottom: 14px; display: inline-flex; gap: 8px; align-items: center; background: #2f5a4c; color: #fff; border-radius: 999px; padding: 8px 13px; font-family: var(--mono); font-size: 11px; letter-spacing: .06em; text-transform: uppercase; box-shadow: 0 10px 24px -10px rgba(0,0,0,.6); }
+  @media (prefers-reduced-motion: reduce) { .lp .view img { animation: none; } }
+  @media (max-width: 600px) {
+    .proj .v-lp { min-height: 440px; }
+    .lp { padding: 18px; gap: 10px; }
+    .lp .src span { font-size: 13px; padding: 7px 10px; }
+    .lp .src span small { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="in">
+    <a class="logo" href="#top">Ян Медведь</a>
+    <nav>
+      <a href="#projects">Проекты</a>
+      <a href="#skills">Навыки</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+    <div class="right">
+      <a class="em" href="https://t.me/yan_marketer">@yan_marketer</a>
+      <a class="btn" href="yan-medved-resume.pdf" download>Скачать резюме</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="hero-photo">
+      <img src="assets/yan-portrait.jpg" alt="Ян Медведь, портрет" width="1122" height="1402">
+      <div class="cap"><b>Ян Медведь</b></div>
+    </div>
+    <div class="hero-text">
+      <h1>Ян Медведь <em>Маркетолог.</em></h1>
+      <p class="lead">Больше шести лет в digital. Четыре с половиной года работал в сетке новостных Telegram-каналов, с 2024 года веду маркетинг сети сервисов MG: соцсети, рекламу, бренд и продажи. Сценарии роликов пишу сам.</p>
+      <div class="ctas">
+        <a class="btn dark" href="yan-medved-resume.pdf" download>Скачать резюме ↓</a>
+        <a class="btn" href="#contact">Написать в Telegram</a>
+      </div>
+      <div class="xp-head"><span class="mono">Опыт</span><a class="link" href="#projects">Проекты <span>→</span></a></div>
+      <div class="xp-row"><span class="yrs">2024 — сейчас</span><span><b>MG</b>, старший маркетолог</span><span class="where">Тюнинг выхлопа</span></div>
+      <div class="xp-row"><span class="yrs">2020 — 2024</span><span><b>Медиахолдинг</b>, контент-менеджер, затем медиабайер</span><span class="where">NDA</span></div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <div class="item"><span class="mono">ВКонтакте MG</span><b>20,5K → 66K подписчиков</b></div>
+      <div class="item"><span class="mono">Instagram MG</span><b>36,7 млн просмотров</b></div>
+      <div class="item"><span class="mono">MG</span><b>ребрендинг и ИИ-кит</b></div>
+      <div class="item"><span class="mono">Freedom Detailing</span><b>сайт, аудит, скрипты</b></div>
+      <div class="item"><span class="mono">Telegram</span><b>4,5 года в медиа</b></div>
+      <div class="item"><span class="mono">ВКонтакте MG</span><b>20,5K → 66K подписчиков</b></div>
+      <div class="item"><span class="mono">Instagram MG</span><b>36,7 млн просмотров</b></div>
+      <div class="item"><span class="mono">MG</span><b>ребрендинг и ИИ-кит</b></div>
+      <div class="item"><span class="mono">Freedom Detailing</span><b>сайт, аудит, скрипты</b></div>
+      <div class="item"><span class="mono">Telegram</span><b>4,5 года в медиа</b></div>
+      <div class="item"><span class="mono">ВКонтакте MG</span><b>20,5K → 66K подписчиков</b></div>
+      <div class="item"><span class="mono">Instagram MG</span><b>36,7 млн просмотров</b></div>
+      <div class="item"><span class="mono">MG</span><b>ребрендинг и ИИ-кит</b></div>
+      <div class="item"><span class="mono">Freedom Detailing</span><b>сайт, аудит, скрипты</b></div>
+      <div class="item"><span class="mono">Telegram</span><b>4,5 года в медиа</b></div>
+      <div class="item"><span class="mono">ВКонтакте MG</span><b>20,5K → 66K подписчиков</b></div>
+      <div class="item"><span class="mono">Instagram MG</span><b>36,7 млн просмотров</b></div>
+      <div class="item"><span class="mono">MG</span><b>ребрендинг и ИИ-кит</b></div>
+      <div class="item"><span class="mono">Freedom Detailing</span><b>сайт, аудит, скрипты</b></div>
+      <div class="item"><span class="mono">Telegram</span><b>4,5 года в медиа</b></div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <section id="projects">
+      <div class="shead rv">
+        <div>
+          <h2 class="h2">Что я сделал</h2>
+        </div>
+      </div>
+
+      <div class="stack">
+        <article class="proj" id="p01" style="--i:0; --rot:-.4deg">
+          <div class="txt">
+            <div>
+              <span class="mono">MG, ВКонтакте</span>
+              <h3>Сообщество Mr.Glushitel</h3>
+              <p>Контент и клипы для сообщества сервиса по ремонту и тюнингу выхлопных систем.</p>
+            </div>
+            <div class="res">
+              <span class="mono">Подписчики, окт 2024 — ноя 2026</span>
+              <b>20,5K → 66K</b>
+              <p class="sub">Просмотры контента за год: 31,1 млн → 134,8 млн</p>
+              <div class="foot"><div class="tags"><span>SMM</span><span>ВКонтакте</span><span>Клипы</span></div></div>
+            </div>
+          </div>
+          <div class="vis v-ink">
+            <div class="overlap">
+              <figure class="back"><img src="assets/projects/mg-vk-subs-2024.jpg" alt="График подписчиков ВКонтакте: 20 453 на 15 октября 2024" width="1000" height="637" loading="lazy"><span class="pill dk">Окт 2024</span></figure>
+              <figure class="front"><img src="assets/projects/mg-vk-subs-2026.jpg" alt="График подписчиков ВКонтакте: 65 955 на 24 ноября 2026" width="1000" height="688" loading="lazy"><span class="pill dk">Ноя 2026</span></figure>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj" id="p02" style="--i:1; --rot:.3deg">
+          <div class="txt">
+            <div>
+              <span class="mono">MG, Instagram</span>
+              <h3>Instagram и Reels @misterglushitel</h3>
+              <p>Reels и публикации для пяти сервисных центров в Москве и одного в Петербурге.</p>
+            </div>
+            <div class="res">
+              <span class="mono">Просмотры, дек 2025 — ноя 2026</span>
+              <b>36,7 млн</b>
+              <p class="sub">+36,9 тыс. чистых подписчиков, 2,5 млн лайков, 126,6 тыс. репостов</p>
+              <div class="foot"><div class="tags"><span>Instagram</span><span>Reels</span><span>Сценарии</span></div></div>
+            </div>
+          </div>
+          <div class="vis v-olive">
+            <div class="overlap">
+              <figure class="back"><img src="assets/projects/mg-ig-grid.jpg" alt="Лента @misterglushitel с просмотрами роликов" width="1000" height="439" loading="lazy"><span class="pill dk">Профиль</span></figure>
+              <figure class="front"><img src="assets/projects/mg-ig-metrics.jpg" alt="Аналитика Instagram: 36,7 млн просмотров, 2,5 млн лайков, 126,6 тыс. репостов" width="1000" height="763" loading="lazy"><span class="pill dk">Дек 2025 — ноя 2026</span></figure>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj" id="p03" style="--i:2; --rot:-.2deg">
+          <div class="txt">
+            <div>
+              <span class="mono">MG, Бренд</span>
+              <h3>Ребрендинг Mr.Glushitel</h3>
+              <p>Новый логотип в двух версиях, полной и короткой MG, фирменный зелёный, шрифт и правила бренда.</p>
+            </div>
+            <div class="res">
+              <b>Единый стиль во всех каналах</b>
+              <div class="foot"><div class="tags"><span>Логотип</span><span>Айдентика</span><span>Гайдлайн</span></div></div>
+            </div>
+          </div>
+          <div class="vis v-black">
+            <div class="brand">
+              <img class="logo" src="assets/projects/mg-logo-primary.png" alt="Логотип MR.GLUSHITEL" width="900" height="301" loading="lazy">
+              <div class="row">
+                <div class="sw" style="--c:#000"><span></span><b>#000000</b></div>
+                <div class="sw" style="--c:#fff"><span></span><b>#FFFFFF</b></div>
+                <div class="sw" style="--c:#9AFF1C"><span></span><b>#9AFF1C</b></div>
+              </div>
+              <div class="row type">
+                <img src="assets/projects/mg-type.png" alt="Шрифт Gubia Black: тюнинг выхлопа" width="522" height="260" loading="lazy">
+                <div><b>Gubia Black</b><span>заголовки</span></div>
+                <img class="mg" src="assets/projects/mg-logo-mg.png" alt="Короткий логотип MG" width="700" height="700" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj" id="p04" style="--i:3; --rot:.4deg">
+          <div class="txt">
+            <div>
+              <span class="mono">MG, ИИ-визуал</span>
+              <h3>ИИ-креативы по дизайн-системе</h3>
+              <p>ИИ-кит бренда: логотипы, шрифт, правила вёрстки и эталонные макеты. Нейросеть собирает рекламу и акции в едином стиле.</p>
+            </div>
+            <div class="res">
+              <b>26 эталонных макетов</b>
+              <div class="foot"><div class="tags"><span>Генеративный ИИ</span><span>Дизайн-система</span><span>Креативы</span></div></div>
+            </div>
+          </div>
+          <div class="vis v-black">
+            <div class="wall">
+              <div class="col">
+                <img src="assets/projects/mg-kit-01.jpg" alt="Креатив MR.GLUSHITEL из ИИ-кита" width="366" height="650" loading="lazy">
+                <img src="assets/projects/mg-kit-06.jpg" alt="Креатив MR.GLUSHITEL из ИИ-кита" width="366" height="650" loading="lazy">
+                <img src="assets/projects/mg-kit-10.jpg" alt="Креатив MR.GLUSHITEL из ИИ-кита" width="366" height="650" loading="lazy">
+                <img src="assets/projects/mg-kit-01.jpg" alt="" width="366" height="650" loading="lazy">
+                <img src="assets/projects/mg-kit-06.jpg" alt="" width="366" height="650" loading="lazy">
+                <img src="assets/projects/mg-kit-10.jpg" alt="" width="366" height="650" loading="lazy">
+              </div>
+              <div class="col">
+                <img src="assets/projects/mg-kit-22.jpg" alt="Креатив MR.GLUSHITEL из ИИ-кита" width="366" height="650" loading="lazy">
+                <img src="assets/projects/mg-kit-02.jpg" alt="Креатив MR.GLUSHITEL из ИИ-кита" width="366" height="650" loading="lazy">
+                <img src="assets/projects/mg-kit-09.jpg" alt="Креатив MR.GLUSHITEL из ИИ-кита" width="366" height="650" loading="lazy">
+                <img src="assets/projects/mg-kit-22.jpg" alt="" width="366" height="650" loading="lazy">
+                <img src="assets/projects/mg-kit-02.jpg" alt="" width="366" height="650" loading="lazy">
+                <img src="assets/projects/mg-kit-09.jpg" alt="" width="366" height="650" loading="lazy">
+              </div>
+              <div class="col">
+                <img src="assets/projects/mg-kit-08.jpg" alt="Креатив MR.GLUSHITEL из ИИ-кита" width="366" height="650" loading="lazy">
+                <img src="assets/projects/mg-kit-23.jpg" alt="Креатив MR.GLUSHITEL из ИИ-кита" width="366" height="650" loading="lazy">
+                <img src="assets/projects/mg-kit-11.jpg" alt="Креатив MR.GLUSHITEL из ИИ-кита" width="366" height="650" loading="lazy">
+                <img src="assets/projects/mg-kit-08.jpg" alt="" width="366" height="650" loading="lazy">
+                <img src="assets/projects/mg-kit-23.jpg" alt="" width="366" height="650" loading="lazy">
+                <img src="assets/projects/mg-kit-11.jpg" alt="" width="366" height="650" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj" id="p05" style="--i:4; --rot:-.3deg">
+          <div class="txt">
+            <div>
+              <span class="mono">Freedom Detailing, Бренд, сайт и карты</span>
+              <h3>Логотип, лендинг и Яндекс Карты</h3>
+              <p>Айдентика и сайт детейлинга на Шелепихе: оклейка автомобилей полиуретановой плёнкой, расчёт стоимости онлайн. Написал юридические документы для сайта: <a href="https://freedomdetailing.ru/privacy-policy" target="_blank" rel="noopener">политику обработки персональных данных</a>, <a href="https://freedomdetailing.ru/cookie-policy" target="_blank" rel="noopener">политику cookie</a>, <a href="https://freedomdetailing.ru/consent-personal-data" target="_blank" rel="noopener">согласие на обработку данных</a> и <a href="https://freedomdetailing.ru/consent-marketing" target="_blank" rel="noopener">согласие на рекламную рассылку</a>. Оформил карточку компании на Яндекс Картах и работал с отзывами.</p>
+            </div>
+            <div class="res">
+              <b>4,5 → 5,0 на Яндекс Картах</b>
+              <p class="sub">Рейтинг по 31 оценке, сайт запущен</p>
+              <div class="foot"><div class="tags"><span>Логотип</span><span>Лендинг</span><span>Документы сайта</span><span>Яндекс Карты</span></div><a class="link" href="https://freedomdetailing.ru" target="_blank" rel="noopener">freedomdetailing.ru <span>↗</span></a></div>
+            </div>
+          </div>
+          <div class="vis v-ink">
+            <div class="story">
+              <figure class="site"><img src="assets/projects/freedom-site.jpg" alt="Главный экран сайта freedomdetailing.ru" width="1440" height="560" loading="lazy"><span class="pill">Сайт</span></figure>
+              <figure class="logo"><img src="assets/projects/freedom-logo.png" alt="Логотип Freedom Detailing" width="600" height="600" loading="lazy"></figure>
+              <div class="maps">
+                <figure class="was"><img src="assets/projects/freedom-yamaps-before.jpg" alt="Карточка Freedom на Яндекс Картах раньше: 4,5, 10 оценок" width="1104" height="403" loading="lazy"><span class="pill">Было</span></figure>
+                <figure class="now"><img src="assets/projects/freedom-yamaps-now.jpg" alt="Карточка Freedom на Яндекс Картах сейчас: 5,0, 31 оценка" width="806" height="486" loading="lazy"><span class="pill">Стало</span></figure>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj" id="p06" style="--i:5; --rot:.2deg">
+          <div class="txt">
+            <div>
+              <span class="mono">Freedom Detailing, Прайс</span>
+              <h3>Прайс шиномонтажа: до и после</h3>
+              <p>Бумажный прайс с печатью превратил в читаемую таблицу в стиле бренда: разделы по типу авто, диаметры, сезонное хранение.</p>
+            </div>
+            <div class="res">
+              <b>Фирменный читаемый прайс</b>
+              <div class="foot"><div class="tags"><span>Дизайн</span><span>Прайс</span><span>Бренд</span></div></div>
+            </div>
+          </div>
+          <div class="vis v-sand">
+            <div class="slider">
+              <div class="frame">
+                <img src="assets/projects/freedom-price-after-crop.jpg" alt="Фрагмент нового прайса шиномонтажа Freedom Detailing" width="1200" height="491" loading="lazy">
+                <img class="before" src="assets/projects/freedom-price-before-crop.jpg" alt="Фрагмент старого бумажного прайса шиномонтажа" width="880" height="410" loading="lazy">
+                <span class="bar"></span>
+              </div>
+              <div class="legend"><span class="pill dk">До</span><span class="hint">Потяните шторку</span><span class="pill">После</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj" id="p07" style="--i:6; --rot:-.4deg">
+          <div class="txt">
+            <div>
+              <span class="mono">Freedom Detailing, Marketing Lead</span>
+              <h3>Аудит бизнеса и скрипты продаж</h3>
+              <p>Выездная диагностика, анализ CRM, расходов, конкурентов и локального рынка: 13 разделов с рекомендациями. Плюс скрипты для входящих и исходящих звонков.</p>
+            </div>
+            <div class="res">
+              <b>Аудит + 10 страниц скриптов</b>
+              <div class="foot"><div class="tags"><span>Аналитика</span><span>CRM</span><span>Скрипты продаж</span></div></div>
+            </div>
+          </div>
+          <div class="vis v-stone">
+            <div class="fanp">
+              <img src="assets/projects/freedom-scripts-01.jpg" alt="Обложка скриптов менеджера Freedom Detailing" width="800" height="1131" loading="lazy">
+              <img src="assets/projects/freedom-scripts-03.jpg" alt="Скрипты: универсальная карта разговора" width="800" height="1131" loading="lazy">
+              <img src="assets/projects/freedom-scripts-08.jpg" alt="Скрипты: ответы на возражения" width="800" height="1131" loading="lazy">
+              <img src="assets/projects/freedom-scripts-10.jpg" alt="Скрипты: шпаргалка на одну страницу" width="800" height="1131" loading="lazy">
+            </div>
+          </div>
+        </article>
+
+        <article class="proj" id="p08" style="--i:7; --rot:.3deg">
+          <div class="txt">
+            <div>
+              <span class="mono">Другие клиенты, Айдентика и сайты</span>
+              <h3>Логотип, вывеска и сайт</h3>
+              <ul class="pipe">
+                <li>RentTimeCar: логотип</li>
+                <li>Детейлинг «Контраст»: вывеска</li>
+                <li>Accolade: сайт theaccolade.ru</li>
+              </ul>
+            </div>
+            <div class="res">
+              <b>3 клиента</b>
+              <div class="foot"><div class="tags"><span>Логотип</span><span>Вывеска</span><span>Сайт</span></div></div>
+            </div>
+          </div>
+          <div class="vis v-ink">
+            <div class="bento">
+              <figure class="kl"><img src="assets/projects/kontrast-logo.jpg" alt="Логотип детейлинга «Контраст»" width="1000" height="264" loading="lazy"><figcaption>Контраст, логотип</figcaption></figure>
+              <figure class="rt"><img src="assets/projects/renttimecar-logo.jpg" alt="Логотип RentTimeCar" width="700" height="700" loading="lazy"><figcaption>RentTimeCar</figcaption></figure>
+              <figure class="ks"><img src="assets/projects/kontrast-facade.jpg" alt="Вывеска «Контраст» на фасаде" width="1000" height="338" loading="lazy"><figcaption>Контраст, вывеска</figcaption></figure>
+              <figure class="ac"><span class="win"><img src="assets/projects/accolade-site.jpg" alt="Главный экран сайта theaccolade.ru" width="1400" height="790" loading="lazy"></span><figcaption>Accolade, сайт</figcaption></figure>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj" id="p09" style="--i:8; --rot:.3deg">
+          <div class="txt">
+            <div>
+              <span class="mono">Freedom Detailing, Performance</span>
+              <h3>Лиды из Директа и Авито</h3>
+              <p>Запуск и ведение рекламы в Яндекс Директе и на Авито для детейлинга на Шелепихе: объявления, креативы и трафик на лендинг.</p>
+            </div>
+            <div class="res">
+              <b>CPL 900 ₽</b>
+              <div class="foot"><div class="tags"><span>Яндекс Директ</span><span>Авито</span><span>Креативы</span></div></div>
+            </div>
+          </div>
+          <div class="vis v-sand v-lp"><div class="lp">
+            <div class="src"><span><small>Реклама</small>Яндекс Директ</span><span><small>Реклама</small>Авито</span><i>→ лендинг → заявка</i></div>
+            <div class="win"><div class="bar"><b></b><b></b><b></b><span>freedomdetailing.ru</span></div><div class="view"><img src="assets/projects/fd-landing.jpg" alt="Лендинг freedomdetailing.ru: зоны риска, этапы и форма расчёта со скидкой 10%" width="1200" height="1400" loading="lazy"></div><span class="goal">Форма заявки, −10%</span></div>
+          </div></div>
+        </article>
+
+        <article class="proj" id="p10" style="--i:9; --rot:-.2deg">
+          <div class="txt">
+            <div>
+              <span class="mono">MG, ИИ-автоматизация</span>
+              <h3>Контент-завод на n8n</h3>
+              <ol class="pipe">
+                <li><span class="mono">01</span>Тема и бриф</li>
+                <li><span class="mono">02</span>Текст в ChatGPT или Claude</li>
+                <li><span class="mono">03</span>Визуал в ComfyUI по дизайн-системе</li>
+                <li><span class="mono">04</span>Согласование и публикация</li>
+              </ol>
+            </div>
+            <div class="res">
+              <b>20+ единиц в месяц</b>
+              <div class="foot"><div class="tags"><span>n8n</span><span>LLM</span><span>ComfyUI</span></div></div>
+            </div>
+          </div>
+          <div class="vis v-mg">
+      <div class="plant">
+        <div class="feed">
+          <span style="--l:2%;--d:0s;--r:-4deg">Бриф</span>
+          <span style="--l:22%;--d:.8s;--r:3deg">Факты</span>
+          <span class="g" style="--l:40%;--d:1.6s;--r:-2deg">#9AFF1C</span>
+          <span style="--l:58%;--d:2.4s;--r:5deg">Фото</span>
+          <span style="--l:74%;--d:3.2s;--r:-3deg">Логотип</span>
+          <span style="--l:12%;--d:4s;--r:2deg">Gubia Black</span>
+        </div>
+        <div class="shop">
+          <div class="top"><b>n8n</b><span class="mono">контент-завод</span></div>
+          <div class="steps">
+            <div style="--n:0"><span class="mono">01</span>Бриф</div>
+            <div style="--n:1"><span class="mono">02</span>Текст</div>
+            <div style="--n:2"><span class="mono">03</span>Визуал</div>
+            <div style="--n:3"><span class="mono">04</span>Публикация</div>
+          </div>
+        </div>
+        <div class="belt"><div class="track"><img src="assets/projects/mg-out-1.jpg" alt="Вакансия мастера по выхлопу, макет из ИИ-кита" width="480" height="853" loading="lazy"><img src="assets/projects/mg-out-2.jpg" alt="Вакансия мастера-аргонщика, макет из ИИ-кита" width="480" height="853" loading="lazy"><img src="assets/projects/mg-out-3.jpg" alt="Акция на тюнинг выхлопа, макет из ИИ-кита" width="480" height="643" loading="lazy"><img src="assets/projects/mg-out-4.jpg" alt="Анонс нового сервиса в Санкт-Петербурге, макет из ИИ-кита" width="480" height="600" loading="lazy"><img src="assets/projects/mg-out-5.jpg" alt="Вакансия мастера-приёмщика, макет из ИИ-кита" width="480" height="720" loading="lazy"><img src="assets/projects/mg-out-6.jpg" alt="Сторис с колесом фортуны, макет из ИИ-кита" width="480" height="853" loading="lazy"><img src="assets/projects/mg-out-1.jpg" alt="" width="480" height="853" loading="lazy"><img src="assets/projects/mg-out-2.jpg" alt="" width="480" height="853" loading="lazy"><img src="assets/projects/mg-out-3.jpg" alt="" width="480" height="643" loading="lazy"><img src="assets/projects/mg-out-4.jpg" alt="" width="480" height="600" loading="lazy"><img src="assets/projects/mg-out-5.jpg" alt="" width="480" height="720" loading="lazy"><img src="assets/projects/mg-out-6.jpg" alt="" width="480" height="853" loading="lazy"></div></div>
+      </div>
+    </div>
+        </article>
+
+        <article class="proj" id="p11" style="--i:10; --rot:.4deg">
+          <div class="txt">
+            <div>
+              <span class="mono">Freedom Detailing, Продажи</span>
+              <h3>ИИ-контроль звонков</h3>
+              <p>Скрипты продаж для менеджеров и ИИ-проверка звонков по ним: система находит разговоры, где клиента упустили, и показывает момент и причину.</p>
+            </div>
+            <div class="res">
+              <b>3–4 упущенных клиента в месяц</b>
+              <div class="foot"><div class="tags"><span>Скрипты</span><span>ИИ</span><span>Отдел продаж</span></div></div>
+            </div>
+          </div>
+          <div class="vis v-stone v-call"><div class="trk">
+  <div class="top"><span class="mono">Запись звонка</span><span class="flag">Клиент упущен</span></div>
+  <div class="box"><span class="pin flag">Момент потери</span><span class="zone"></span><div class="wave"><b style="--h:59"></b><b style="--h:37"></b><b style="--h:68"></b><b style="--h:24"></b><b style="--h:27"></b><b style="--h:86"></b><b style="--h:30"></b><b style="--h:64"></b><b style="--h:92"></b><b style="--h:25"></b><b style="--h:82"></b><b style="--h:45"></b><b style="--h:22"></b><b style="--h:29"></b><b style="--h:73"></b><b style="--h:71"></b><b style="--h:26"></b><b style="--h:48"></b><b style="--h:29"></b><b style="--h:88"></b><b style="--h:72"></b><b style="--h:25"></b><b style="--h:90"></b><b style="--h:33"></b><b style="--h:46"></b><b style="--h:98"></b><b style="--h:98"></b><b style="--h:92"></b><b style="--h:25"></b><b style="--h:91"></b><b style="--h:92"></b><b style="--h:68"></b><b style="--h:24"></b><b style="--h:46"></b><b style="--h:23"></b><b style="--h:89"></b><b style="--h:35"></b><b style="--h:55"></b><b style="--h:71"></b><b style="--h:36"></b><b style="--h:87"></b><b style="--h:33"></b><b style="--h:91"></b><b style="--h:57"></b><b style="--h:89"></b><b style="--h:41"></b><b style="--h:31"></b><b style="--h:92"></b><b style="--h:91"></b><b style="--h:99"></b><b style="--h:42"></b><b style="--h:65"></b><b style="--h:30"></b><b style="--h:88"></b><b style="--h:26"></b><b style="--h:90"></b><b style="--h:25"></b><b style="--h:97"></b><b style="--h:44"></b><b style="--h:81"></b><b style="--h:86"></b><b style="--h:72"></b><b style="--h:58"></b><b style="--h:77"></b><b style="--h:92"></b><b class="after" style="--h:76"></b><b class="after" style="--h:64"></b><b class="after" style="--h:56"></b><b class="after" style="--h:49"></b><b class="after" style="--h:41"></b><b class="after" style="--h:49"></b><b class="after" style="--h:28"></b><b class="after" style="--h:91"></b><b class="after" style="--h:56"></b><b class="after" style="--h:85"></b><b class="after" style="--h:81"></b><b class="after" style="--h:61"></b><b class="after" style="--h:75"></b><b class="after" style="--h:54"></b><b class="after" style="--h:95"></b><b class="after" style="--h:27"></b><b class="after" style="--h:33"></b><b class="after" style="--h:83"></b><b class="after" style="--h:71"></b><b class="after" style="--h:39"></b><b class="after" style="--h:61"></b><b class="after" style="--h:37"></b><b class="after" style="--h:80"></b><b class="after" style="--h:71"></b><b class="after" style="--h:23"></b></div><div class="lg"><span>начало</span><span>конец звонка</span></div></div>
+  <div class="quote"><p><small>Клиент</small>«Дороговато, я подумаю»</p><p><small>Менеджер</small>«Хорошо, до свидания»</p><p class="r">ИИ: возражение по цене не отработано, запись не предложена</p></div>
+</div></div>
+        </article>
+
+        <article class="proj" id="p12" style="--i:11; --rot:-.3deg">
+          <div class="txt">
+            <div>
+              <span class="mono">Медиахолдинг, 2020 — 2024</span>
+              <h3>Медиабаинг в Telegram</h3>
+              <p>Закупка посевов для сетки новостных каналов и проверка площадок на накрутки перед покупкой.</p>
+            </div>
+            <div class="res">
+              <b>22 ₽ за подписчика</b>
+              <div class="foot"><div class="tags"><span>Telegram</span><span>Посевы</span><span>Аналитика</span></div></div>
+            </div>
+          </div>
+          <div class="vis v-clay"><figure class="sheet"><img src="assets/projects/tg-seeding-table.jpg" alt="Таблица подбора Telegram-каналов для посевов: цена поста, CPM, подписчики, охваты, пол аудитории; названия каналов и ссылки скрыты" width="1684" height="1112" loading="lazy"><span class="pill dk">Подбор каналов</span></figure></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="shead rv">
+        <div>
+          <h2 class="h2">Чем могу помочь</h2>
+        </div>
+      </div>
+      <div class="skills rv">
+        <a class="skill accent" href="#p02">
+          <div class="top"><h3>Reels и UGC</h3><span class="arr" aria-hidden="true">→</span></div>
+          <div class="proof"><b>36,7&nbsp;млн</b><span>просмотров в Instagram за 11 месяцев</span></div>
+          <p>Сценарии и работа с блогерами.</p>
+          <div class="tools"><span>CapCut</span> <span>Premiere Pro</span> <span>DaVinci</span> <span>After Effects</span></div>
+        </a>
+        <a class="skill" href="#p01">
+          <div class="top"><h3>SMM и бренд</h3><span class="arr" aria-hidden="true">→</span></div>
+          <div class="proof"><b>×3,2</b><span>рост ВКонтакте: 20,5K → 66K</span></div>
+          <p>Стратегия, ребрендинг, айдентика и единый дизайн-код во всех соцсетях.</p>
+          <div class="tools"><span>Figma</span> <span>Photoshop</span></div>
+        </a>
+        <a class="skill" href="#p04">
+          <div class="top"><h3>ИИ-автоматизация</h3><span class="arr" aria-hidden="true">→</span></div>
+          <div class="proof"><b>26</b><span>эталонных ИИ-макетов бренда</span></div>
+          <p>Контент-заводы на n8n, генерация визуала, ИИ-контроль звонков.</p>
+          <div class="tools"><span>n8n</span> <span>ChatGPT</span> <span>Claude</span> <span>ComfyUI</span> <span>Midjourney</span></div>
+        </a>
+        <a class="skill" href="#p09">
+          <div class="top"><h3>Performance-реклама</h3><span class="arr" aria-hidden="true">→</span></div>
+          <div class="proof"><b>CPL 900&nbsp;₽</b><span>Директ и Авито</span></div>
+          <p>Кампании, посадочные под сегменты, работа с CPL и конверсией в продажу.</p>
+          <div class="tools"><span>Яндекс Директ</span> <span>Авито</span> <span>Метрика</span> <span>Tilda</span></div>
+        </a>
+        <a class="skill" href="#p12">
+          <div class="top"><h3>Медиабаинг в Telegram</h3><span class="arr" aria-hidden="true">→</span></div>
+          <div class="proof"><b>22&nbsp;₽</b><span>цена подписчика в посевах</span></div>
+          <p>Посевы, проверка каналов на накрутки, оценка цены подписчика.</p>
+          <div class="tools"><span>TGStat</span> <span>Посевы</span></div>
+        </a>
+        <a class="skill" href="#p05">
+          <div class="top"><h3>Карты и SEO</h3><span class="arr" aria-hidden="true">→</span></div>
+          <div class="proof"><b>4,5 → 5,0</b><span>рейтинг Freedom на Яндекс Картах</span></div>
+          <p>Продвижение на картах, работа с отзывами и рейтингом, базовое SEO.</p>
+          <div class="tools"><span>Яндекс Бизнес</span> <span>Яндекс Карты</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact rv">
+        <div class="intro">
+          <h2 class="h2">Напишите мне</h2>
+          <p>Расскажите о компании и задаче, отвечу в Telegram или на почту.</p>
+        </div>
+        <div class="clist">
+          <a href="https://t.me/yan_marketer"><b>Telegram</b><span class="v">@yan_marketer</span><span>→</span></a>
+          <a href="mailto:yan.medved1999@yandex.ru"><b>Email</b><span class="v">yan.medved1999@yandex.ru</span><span>→</span></a>
+          <a href="yan-medved-resume.pdf" download><b>Скачать резюме</b><span class="v">PDF</span><span>↓</span></a>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><span class="mono">Маркетолог</span><ul><li>SMM, UGC, Reels</li><li>ИИ-контент</li></ul></div>
+      <div><span class="mono">Сайт</span><ul><li><a href="#projects">Проекты</a></li><li><a href="#skills">Навыки</a></li></ul></div>
+      <div><span class="mono">Контакты</span><ul><li><a href="https://t.me/yan_marketer">Telegram</a></li><li><a href="mailto:yan.medved1999@yandex.ru">Email</a></li></ul></div>
+    </div>
+    <div class="bottom"><span>© 2026 Ян Медведь</span><a href="#top">Наверх ↑</a></div>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var hdr = document.getElementById('hdr');
+    function onScroll() { hdr.classList.toggle('scrolled', window.scrollY > 40); }
+    onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+
+    var cards = Array.prototype.slice.call(document.querySelectorAll('.proj'));
+    var mq = document.querySelector('.marquee');
+    var ticking = false;
+    function pause() {
+      ticking = false;
+      var vh = window.innerHeight;
+      var rects = cards.map(function (c) { return c.getBoundingClientRect(); });
+      cards.forEach(function (c, i) {
+        var r = rects[i], next = rects[i + 1], low = -1;
+        for (var j = i + 1; j < rects.length && rects[j].top - r.top < 40 + (j - i) * 14; j++) low = Math.max(low, rects[j].bottom);
+        var cov = !!next && next.top - r.top < 40 && low >= Math.min(r.bottom, vh) - 1;
+        c.classList.toggle('off', cov || r.bottom < 0 || r.top > vh);
+        c.classList.toggle('cov', cov && next.top < vh);
+      });
+      if (mq) { var m = mq.getBoundingClientRect(); mq.classList.toggle('off', m.bottom < 0 || m.top > vh); }
+    }
+    function schedule() { if (!ticking) { ticking = true; requestAnimationFrame(pause); } }
+    pause(); addEventListener('scroll', schedule, { passive: true }); addEventListener('resize', schedule);
+
+    document.querySelectorAll('a[href^="#p"]').forEach(function (a) {
+      a.addEventListener('click', function (ev) {
+        var card = document.getElementById(a.getAttribute('href').slice(1));
+        if (!card || getComputedStyle(card).position !== 'sticky') return;
+        ev.preventDefault();
+        card.style.position = 'static';
+        var y = card.getBoundingClientRect().top + window.scrollY;
+        card.style.position = '';
+        window.scrollTo({ top: y - parseFloat(getComputedStyle(card).top), behavior: 'smooth' });
+        history.replaceState(null, '', a.getAttribute('href'));
+      });
+    });
+
+    document.querySelectorAll('.slider .frame').forEach(function (f) {
+      function set(ev) {
+        var r = f.getBoundingClientRect();
+        var x = Math.min(Math.max((ev.clientX - r.left) / r.width, 0), 1);
+        f.style.setProperty('--x', (x * 100) + '%');
+      }
+      f.addEventListener('pointerdown', function (ev) { f.setPointerCapture(ev.pointerId); set(ev); });
+      f.addEventListener('pointermove', function (ev) { if (ev.buttons || ev.pointerType !== 'mouse') set(ev); });
+    });
+
+    document.querySelectorAll('.plant .track').forEach(function (tr) {
+      var sync = function () { tr.style.animationDuration = (tr.offsetWidth / 2 / (28 / 1.2)) + 's'; };
+      sync();
+      addEventListener('resize', sync);
+      tr.querySelectorAll('img').forEach(function (im) { im.addEventListener('load', sync); });
+    });
+
+    var els = document.querySelectorAll('.rv');
+    if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('in'); }); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -10% 0px' });
+    els.forEach(function (e) { io.observe(e); });
+  })();
+</script>
+</body>
+</html>
